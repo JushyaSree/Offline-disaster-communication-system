@@ -1,0 +1,5 @@
+{
+  "name": "Offline Disaster Communication System",
+  "description": "A Bluetooth-based peer-to-peer mesh networking app for emergency communication during disasters when internet and cellular networks are unavailable.",
+  "requestFramePermissions": ["geolocation"]
+}
